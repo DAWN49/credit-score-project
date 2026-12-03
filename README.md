@@ -1,3 +1,6 @@
+Резюме (CV):
+Tumanov_egor_CV_avito.pdf
+
 # Credit Scoring ML Project
 
 ## Бизнес-задача
